@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Smart Productivity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2 class="logo">✦ FocusFlow</h2>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <button class="nav active" data-filter="all">▦ All Tasks</button>
+        <button class="nav" data-filter="pending">◷ Pending</button>
+        <button class="nav" data-filter="completed">✓ Completed</button>
+        <button class="nav" data-filter="today">☀ Today</button>
+
+        <div class="focus-box">
+            <h3>Focus Mode</h3>
+            <p>Stay consistent. One task at a time.</p>
+            <div class="timer" id="timer">25:00</div>
+            <button id="timerBtn">Start Focus</button>
+            <button id="resetTimer" class="reset-btn">Reset</button>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span>✦ Your productivity partner</span>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <p class="welcome">YOUR PERSONAL WORKSPACE</p>
+                <h1>Good day, Achiever! 👋</h1>
+                <p class="sub">Make today count. Small steps, big results.</p>
+            </div>
+
+            <div class="clock-box">
+                <h2 id="clock">00:00:00</h2>
+                <p id="date">Loading date...</p>
+            </div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="totalTasks">0</h2>
+                <p>All your activities</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completedTasks">0</h2>
+                <p>Tasks finished</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending</span>
+                <h2 id="pendingTasks">0</h2>
+                <p>Waiting for you</p>
+            </div>
+
+            <div class="stat-card">
+                <span>Productivity</span>
+                <h2 id="percentage">0%</h2>
+                <p>Completion rate</p>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-heading">
+                <h3>Today's Progress</h3>
+                <span id="progressLabel">0% completed</span>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Tasks</h2>
+                    <p>Plan your day and get things done.</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <input type="text" id="searchInput"
+                    placeholder="Search your tasks...">
+
+                <select id="priorityFilter">
+                    <option value="all">All Priorities</option>
+                    <option value="High">High Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="Low">Low Priority</option>
+                </select>
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="add-task">
+                <h3>+ Create New Task</h3>
+
+                <input type="text" id="taskInput"
+                    placeholder="What do you need to do?">
+
+                <div class="form-grid">
+                    <select id="taskCategory">
+                        <option value="Study">Study</option>
+                        <option value="Work">Work</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <select id="taskPriority">
+                        <option value="High">High Priority</option>
+                        <option value="Medium" selected>Medium Priority</option>
+                        <option value="Low">Low Priority</option>
+                    </select>
+
+                    <input type="date" id="taskDate">
+
+                    <input type="time" id="taskTime">
+                </div>
+
+                <button id="addBtn">+ Add Task</button>
+            </div>
+
+            <div class="list-heading">
+                <h3>Task Overview</h3>
+                <span id="visibleCount">0 tasks</span>
+            </div>
+
+            <div id="taskList"></div>
+
+            <div id="emptyMessage">
+                <div class="empty-icon">✦</div>
+                <h3>No tasks found</h3>
+                <p>Add a task and start being productive!</p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>FOCUSFLOW © 2026 | Designed for your better tomorrow.</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
